@@ -9,5 +9,6 @@
   <children size="2">
     <child location="releases/1.0.8"/>
     <child location="releases/1.0.9"/>
+    <child location="releases/1.0.10"/>
   </children>
 </repository>
