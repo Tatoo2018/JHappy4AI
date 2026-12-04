@@ -4,10 +4,9 @@
             type="org.eclipse.equinox.internal.p2.metadata.repository.CompositeMetadataRepository"
             version="1.0.0">
   <properties size="1">
-    <property name="p2.timestamp" value="1764878400001"/>
+    <property name="p2.timestamp" value="1764878400002"/>
   </properties>
   <children size="2">
-    <child location="releases/1.0.8"/>
     <child location="releases/1.0.9"/>
     <child location="releases/1.0.10"/>
   </children>
