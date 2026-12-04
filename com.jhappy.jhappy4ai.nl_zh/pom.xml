@@ -3,15 +3,15 @@
     <groupId>com.jhappy.jhappy4ai.nl_zh</groupId>
   <artifactId>com.jhappy.jhappy4ai.nl_zh</artifactId>
   <packaging>eclipse-plugin</packaging>
-  
+
        <parent>
         <groupId>JHappy4AI</groupId>
         <artifactId>JHappy4AI.parent</artifactId>
-       <version>1.0.6-SNAPSHOT</version>
+       <version>1.0.7-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
-  
-  
+
+
   <build>
     <sourceDirectory>src</sourceDirectory>
     <resources>

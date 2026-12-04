@@ -2,9 +2,9 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Nl_ja
 Bundle-SymbolicName: com.jhappy.jhappy4ai.nl_ja
-Bundle-Version: 1.0.6.qualifier
+Bundle-Version: 1.0.7.qualifier
 Eclipse-BundleShape: jar
 Bundle-Vendor: JHAPPY
 Fragment-Host: JHappy4AI_eclipsePDEproject;bundle-version="1.0.0"
 Automatic-Module-Name: com.jhappy.jhappy4ai.nl.ja
-Bundle-RequiredExecutionEnvironment: JavaSE-17
+Bundle-RequiredExecutionEnvironment: JavaSE-21

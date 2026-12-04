@@ -2,7 +2,7 @@
 <feature
       id="com.jhappy.jhappy4ai.feature"
       label="JHappy4AIFeature"
-      version="1.0.6.qualifier"
+      version="1.0.7.qualifier"
       provider-name="JHAPPY">
 
    <description url="https://github.com/Tatoo2018/JHappy4AI">
