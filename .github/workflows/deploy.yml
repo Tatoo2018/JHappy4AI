@@ -15,7 +15,7 @@ permissions:
 # GitHub Pagesに公開する対象フォルダ・配置先サブディレクトリ
 env:
   REPOSITORY_PATH: JHappy4AI-updatesite/target/repository
-  DEPLOY_DIR: 1.0.8
+  DEPLOY_DIR: 1.0.9
 
 jobs:
   build:
