@@ -2,7 +2,7 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Nl_ja
 Bundle-SymbolicName: com.jhappy.jhappy4ai.nl_ja
-Bundle-Version: 1.0.8.qualifier
+Bundle-Version: 1.0.9.qualifier
 Eclipse-BundleShape: jar
 Bundle-Vendor: JHAPPY
 Fragment-Host: JHappy4AI_eclipsePDEproject;bundle-version="1.0.0"
