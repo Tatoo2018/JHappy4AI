@@ -7,10 +7,10 @@
 	<parent>
 		<groupId>JHappy4AI</groupId>
 		<artifactId>JHappy4AI.parent</artifactId>
-		<version>1.0.6-SNAPSHOT</version>
+		<version>1.0.7-SNAPSHOT</version>
 		<relativePath>../pom.xml</relativePath>
 	</parent>
-	
+
 	<properties>
     <mac.specific.args></mac.specific.args>
 </properties>
@@ -18,8 +18,8 @@
 <profiles>
     <profile>
     <!--
-			These arguments are necessary to execute JUnit tests on my local Mac, 
-			but they cause errors on GitHub Actions (Linux). 
+			These arguments are necessary to execute JUnit tests on my local Mac,
+			but they cause errors on GitHub Actions (Linux).
 			Therefore, the configuration is split to change depending on the environment.
 		-->
         <id>mac-os-config</id>
