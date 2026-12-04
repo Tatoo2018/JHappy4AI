@@ -19,10 +19,11 @@
 * **Encoding Safety:** Automatically reads files using their respective Eclipse project encodings and exports everything unified in **UTF-8**.
 * **Multilingual:** UI and internal Help contents fully support both English and Japanese.
 
-https://github.com/user-attachments/assets/65710817-0afb-4a87-ab92-dcc81f1b1db6
-
-
 ## 📺 Watch the Tutorial on YouTube:
+
+<a href="https://www.youtube.com/watch?v=WNTH7tCNqLQ" style="width:500px;display:block;">
+  <img src="https://img.youtube.com/vi/WNTH7tCNqLQ/0.jpg" alt="Watch the video" style="width:400px; max-width:500px;">
+</a>
 
 [Click here to watch](https://www.youtube.com/watch?v=WNTH7tCNqLQ)
 
@@ -31,8 +32,14 @@ https://github.com/user-attachments/assets/65710817-0afb-4a87-ab92-dcc81f1b1db6
 To install **JHappy4AI** in your Eclipse IDE, please follow these steps:
 
 1. Choose and copy one of the following Update Site URLs depending on your needs:
-   * **Stable Version (Recommended):** `https://tatoo2018.github.io/JHappy4AI/updatesite/main/`
-   * **Development Version (Latest features):** `https://tatoo2018.github.io/JHappy4AI/updatesite/develop/`
+
+### 🔗 Update Site URLs
+
+| Environment | Branch | Eclipse Update Site URL |
+| :--- | :--- | :--- |
+| **Stable** | `main` | `https://tatoo2018.github.io/JHappy4AI/updatesite/main/` |
+| **Development** | `develop` | `https://tatoo2018.github.io/JHappy4AI/updatesite/develop/` |
+
 2. In Eclipse, go to **Help** > **Install New Software...**.
 3. Click the **Add...** button.
 4. Enter `JHappy4AI` in the Name field and paste your chosen URL into the Location field.
@@ -86,8 +93,12 @@ This update site is automatically maintained by GitHub Actions CI/CD.
 Eclipse IDE に **JHappy4AI** をインストールするには、以下の手順に従ってください。
 
 1. 用途に合わせて、以下のいずれかのアップデートサイトURLをコピーします：
-   * **安定版 (推奨):** `https://tatoo2018.github.io/JHappy4AI/updatesite/main/`
-   * **開発版 (最新機能):** `https://tatoo2018.github.io/JHappy4AI/updatesite/develop/`
+
+| Environment | Branch | Eclipse Update Site URL |
+| :--- | :--- | :--- |
+| **安定版 (推奨)** | `main` | `https://tatoo2018.github.io/JHappy4AI/updatesite/main/` |
+| **開発版 (最新機能):** | `develop` | `https://tatoo2018.github.io/JHappy4AI/updatesite/develop/` |
+
 2. Eclipse を起動し、メニューの **[ヘルプ] (Help)** > **[新規ソフトウェアのインストール...] (Install New Software...)** を選択します。
 3. **[追加...] (Add...)** ボタンをクリックします。
 4. 「名前」欄に `JHappy4AI`、「ロケーション」欄に先ほどコピーした URL を入力し、**[追加]** を押します。
@@ -133,8 +144,12 @@ Eclipse内の以下のメニューからユーザーガイドを確認できま�
 请按照以下步骤在您的 Eclipse IDE 中安装 **JHappy4AI**:
 
 1. 根据您的需求，复制以下任一更新站点 URL：
-   * **稳定版 (推荐):** `https://tatoo2018.github.io/JHappy4AI/updatesite/main/`
-   * **开发版 (最新功能):** `https://tatoo2018.github.io/JHappy4AI/updatesite/develop/`
+
+| Environment | Branch | Eclipse Update Site URL |
+| :--- | :--- | :--- |
+| **稳定版 (推荐):** | `main` | `https://tatoo2018.github.io/JHappy4AI/updatesite/main/` |
+| **开发版 (最新功能):** | `develop` | `https://tatoo2018.github.io/JHappy4AI/updatesite/develop/` |
+
 2. 在 Eclipse 中，前往 **Help (帮助)** > **Install New Software... (安装新软件...)**。
 3. 点击 **Add... (添加...)** 按钮。
 4. 在 Name (名称) 栏输入 `JHappy4AI`，并在 Location (位置) 栏粘贴您选择的 URL。
